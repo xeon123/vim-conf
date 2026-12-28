@@ -10,6 +10,8 @@ de ficheiros pelo Snacks. Noice está desativado.
 - `:checkhealth` verifica dependências e problemas locais.
 - `-` abre o Oil; `<leader>ff` procura ficheiros, incluindo ocultos.
 - `<leader>cv` seleciona o ambiente Python (requer `fd`/`fdfind`); `<leader>db` coloca um breakpoint.
+- `<leader>ac` abre/fecha o Codex, em modo normal ou terminal; também pode usar
+  `:Codex` ou `:CodexToggle`. Requer o CLI `codex` instalado e autenticado.
 
 O perfil opcional `nvim-devops` acrescenta Go, YAML, Helm, Docker, tarefas e
 Orgmode. Para o usar, a mesma configuração deve estar disponível em
