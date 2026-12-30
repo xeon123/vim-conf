@@ -5,7 +5,7 @@ return {
       servers = {
         omnisharp = {
           cmd = {
-            "omnisharp",
+            vim.fn.executable("OmniSharp") == 1 and "OmniSharp" or "omnisharp",
             "-z",
             "--hostPID",
             tostring(vim.fn.getpid()),
